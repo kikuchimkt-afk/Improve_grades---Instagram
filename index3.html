@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern 3: Student Perspective</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .slide-container {
+            aspect-ratio: 4 / 5;
+            width: 100%;
+            max-width: 540px;
+            background: #fff;
+            margin: 0 auto;
+        }
+
+        .grayscale-img {
+            filter: grayscale(100%);
+        }
+
+        .color-splash {
+            filter: none;
+        }
+    </style>
+</head>
+
+<body class="h-full overflow-auto p-4 flex flex-col items-center">
+
+    <div class="slide-container relative overflow-hidden shadow-2xl" id="slideContainer">
+
+        <!-- Slide 1: Hook -->
+        <div class="slide absolute inset-0 bg-gray-900 text-white flex flex-col justify-center items-center p-8 text-center"
+            data-slide="1">
+            <h1 class="text-3xl font-bold mb-4">「どうせ、<br>自分なんて…」</h1>
+            <p class="text-gray-400">そう諦めていませんか？</p>
+        </div>
+
+        <!-- Slide 2: Problem -->
+        <div class="slide absolute inset-0 bg-gray-100 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="2">
+            <div class="w-24 h-24 bg-gray-300 rounded mb-6 flex items-center justify-center text-4xl">📉</div>
+            <p class="text-lg text-gray-700 leading-relaxed">
+                学校の授業についていけない。<br>
+                テストの点がまた下がった。<br>
+                <br>
+                <span class="font-bold">自信を失うのは一瞬です。</span>
+            </p>
+        </div>
+
+        <!-- Slide 3: Turning Point -->
+        <div class="slide absolute inset-0 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="3" style="background: radial-gradient(circle, #ffffff 0%, #e0e0e0 100%);">
+            <p class="text-2xl font-bold text-gray-800 mb-6">でも、</p>
+            <h2 class="text-3xl font-black text-blue-600 leading-relaxed">
+                たった一つの<br>
+                「できた！」が<br>
+                全てを変える。
+            </h2>
+        </div>
+
+        <!-- Slide 4: Method -->
+        <div class="slide absolute inset-0 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="4">
+            <h3 class="text-xl font-bold mb-8">キミだけの「最短ルート」</h3>
+            <div class="space-y-4 w-full px-4">
+                <div class="bg-blue-50 p-3 rounded-lg border border-blue-100">
+                    1. 苦手を特定
+                </div>
+                <div class="bg-blue-100 p-3 rounded-lg border border-blue-200">
+                    2. 一つずつ潰す
+                </div>
+                <div class="bg-blue-500 text-white p-3 rounded-lg font-bold shadow-lg">
+                    3. 気づけば得意に！
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Result -->
+        <div class="slide absolute inset-0 bg-blue-600 text-white flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="5">
+            <h2 class="text-4xl font-black mb-6">「私にもできた！」</h2>
+            <p class="text-lg font-light">
+                その言葉を聞くために、<br>私たちは全力を尽くします。
+            </p>
+        </div>
+
+        <!-- Slide 6: CTA -->
+        <div class="slide absolute inset-0 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="6">
+            <h2 class="text-3xl font-black text-gray-800 mb-2">半年で変わる。</h2>
+            <div class="bg-yellow-400 text-xs font-bold px-3 py-1 rounded mb-8">成績アップ保証キャンペーン中</div>
+
+            <p class="mb-6 text-gray-600">自分を変える一歩を、<br>ここから。</p>
+
+            <div
+                class="w-full bg-black text-white py-4 rounded font-bold tracking-widest hover:bg-gray-800 cursor-pointer">
+                詳細をCHECK
+            </div>
+            <p class="mt-4 text-xs text-gray-400">ECCベストワン藍住</p>
+        </div>
+
+    </div>
+
+    <p class="mt-4 text-xs text-gray-500">Tap to advance</p>
+
+    <script>
+        let current = 1;
+        function showSlide(n) {
+            document.querySelectorAll('.slide').forEach(el => el.classList.add('hidden'));
+            document.querySelector(`[data-slide="${n}"]`).classList.remove('hidden');
+            current = n;
+        }
+        document.getElementById('slideContainer').addEventListener('click', () => {
+            current = current < 6 ? current + 1 : 1;
+            showSlide(current);
+        });
+    </script>
+</body>
+
+</html>

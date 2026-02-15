@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ja" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern 4: Efficiency</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #e0e7ff;
+        }
+
+        .slide-container {
+            aspect-ratio: 4 / 5;
+            width: 100%;
+            max-width: 540px;
+            background: #fff;
+            margin: 0 auto;
+        }
+
+        .skew-box {
+            transform: skewX(-10deg);
+        }
+
+        .italic-font {
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body class="h-full overflow-auto p-4 flex flex-col items-center">
+
+    <div class="slide-container relative overflow-hidden shadow-2xl border-4 border-indigo-900" id="slideContainer">
+
+        <!-- Slide 1: Hook -->
+        <div class="slide absolute inset-0 bg-indigo-900 text-white flex flex-col justify-center items-center p-8 text-center"
+            data-slide="1">
+            <div class="skew-box bg-yellow-400 text-indigo-900 px-4 py-1 mb-4 font-bold text-sm">部活生へ</div>
+            <h1 class="text-4xl font-black italic-font leading-tight mb-4">
+                「時間がない」<br>は言い訳？
+            </h1>
+            <div class="w-full h-1 bg-yellow-400 mt-2"></div>
+        </div>
+
+        <!-- Slide 2: Problem -->
+        <div class="slide absolute inset-0 bg-gray-100 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="2">
+            <div class="text-6xl mb-6">⏰</div>
+            <p class="text-xl font-bold text-gray-800 mb-4">帰宅してクタクタ。<br>机に向かう体力がない。</p>
+            <p class="text-gray-500">でも、ライバルは<br>進んでいく。</p>
+        </div>
+
+        <!-- Slide 3: Solution -->
+        <div class="slide absolute inset-0 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="3">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">
+                <span class="text-red-600 line-through decoration-4">「長時間」</span><br>やる必要はない。
+            </h2>
+            <div class="bg-indigo-600 text-white p-6 rounded-xl shadow-lg">
+                <p class="text-lg">必要なのは、</p>
+                <p class="text-3xl font-black text-yellow-400 mt-2">「短時間」で効く<br>勉強法。</p>
+            </div>
+        </div>
+
+        <!-- Slide 4: Method -->
+        <div class="slide absolute inset-0 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="4">
+            <h3 class="text-xl font-bold mb-8 text-indigo-900">ベストワン流<br>時短学習メソッド</h3>
+
+            <div class="grid grid-cols-2 gap-4 w-full">
+                <div class="bg-gray-100 p-4 rounded text-center">
+                    <p class="text-3xl mb-2">🤖</p>
+                    <p class="font-bold text-sm">AI分析</p>
+                </div>
+                <div class="bg-gray-100 p-4 rounded text-center">
+                    <p class="text-3xl mb-2">👩‍🏫</p>
+                    <p class="font-bold text-sm">プロ戦略</p>
+                </div>
+            </div>
+            <p class="mt-6 text-xl font-bold">キミの「無駄」を<br>ゼロにする。</p>
+        </div>
+
+        <!-- Slide 5: Benefit -->
+        <div class="slide absolute inset-0 bg-yellow-400 text-indigo-900 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="5">
+            <h2 class="text-3xl font-black mb-4">部活も、勉強も、<br>諦めない。</h2>
+            <p class="text-lg font-bold border-t-2 border-indigo-900 pt-4 mt-2">
+                その自信は、<br>一生の武器になる。
+            </p>
+        </div>
+
+        <!-- Slide 6: CTA -->
+        <div class="slide absolute inset-0 flex flex-col justify-center items-center p-8 text-center hidden"
+            data-slide="6">
+            <h2 class="text-3xl font-black italic-font text-indigo-900 mb-2">効率よく、<br>結果を出す。</h2>
+            <p class="text-sm font-bold bg-gray-200 px-3 py-1 rounded text-gray-600 mb-8">成績アップ保証制度あり</p>
+
+            <div
+                class="w-full bg-indigo-900 text-white py-4 skewed-box transform hover:scale-105 transition cursor-pointer font-black text-xl">
+                無料面談受付中
+            </div>
+            <p class="mt-4 text-xs text-gray-400">ECCベストワン藍住</p>
+        </div>
+
+    </div>
+
+    <p class="mt-4 text-xs text-gray-500">Tap to advance</p>
+
+    <script>
+        let current = 1;
+        function showSlide(n) {
+            document.querySelectorAll('.slide').forEach(el => el.classList.add('hidden'));
+            document.querySelector(`[data-slide="${n}"]`).classList.remove('hidden');
+            current = n;
+        }
+        document.getElementById('slideContainer').addEventListener('click', () => {
+            current = current < 6 ? current + 1 : 1;
+            showSlide(current);
+        });
+    </script>
+</body>
+
+</html>
