@@ -10,11 +10,11 @@ These drafts follow the slide-based storytelling format found in the existing `I
 
 | Slide | Content Idea | Visual / Text Style |
 | :--- | :--- | :--- |
-| **1 (Hook)** | **「成績が上がらなければ、<br>授業料は全額お返しします。」** | Bold text on a clean, trustworthy background (Navy/White). |
+| **1 (Hook)** | **「成績が上がらなければ、<br>その先2ヶ月間の授業料が無料。」** | Bold text on a clean, trustworthy background (Navy/White). |
 | **2 (Problem)** | 塾に通っているのに成績が伸びない。<br>それは「時間」と「お金」の<br>もったいない使い方です。 | Image of a worried parent looking at a report card. |
 | **3 (Solution)** | 私たちは、結果に責任を持ちます。<br>なぜなら、<br>「伸びるやり方」を知っているから。 | Confident teacher pointing to a chart. |
 | **4 (Logic)** | ✅ 入塾時の模試で現在地を把握<br>✅ 半年間の徹底指導<br>✅ 同基準のテストで成果を確認 | Checklist style. |
-| **5 (Benefit)** | もし目標未達なら、<br>頂いた授業料はすべてお返しします。<br>リスクは私たちに、成果はあなたに。 | Gold accent text stressing "Full Refund". |
+| **5 (Benefit)** | もし目標未達なら、<br>その先2ヶ月間の授業料が無料になります。<br>リスクは私たちに、成果はあなたに。 | Gold accent text stressing "2ヶ月無料". |
 | **6 (CTA)** | **本気で変えたい方へ。**<br>まずは無料面談で、<br>「伸びる理由」を聞いてください。<br><br>📍ECCベストワン藍住 | CTA Button graphic. |
 
 **Caption:**
@@ -31,7 +31,7 @@ ECCベストワン藍住では、「成績アップ保証制度」を導入し�
 プロフィールのリンクから詳細をチェック！
 🔗 @ecc_bestone_aizumi
 
-#成績アップ保証 #全額返金保証 #徳島塾 #ECCベストワン藍住 #高校受験 #中学生ママ #成績不振 #逆転合格
+#成績アップ保証 #2ヶ月授業料無料 #徳島塾 #ECCベストワン藍住 #高校受験 #中学生ママ #成績不振 #逆転合格
 
 ---
 
@@ -46,7 +46,7 @@ ECCベストワン藍住では、「成績アップ保証制度」を導入し�
 | **3 (Insight)** | お子様がやらないのは、<br>「やりたくない」からではなく<br>「やり方がわからない」からかも。 | Child looking confused at a textbook. |
 | **4 (Solution)** | 「わかった！」が増えれば、<br>「もっとやりたい」に変わります。<br>私たちはそのキッカケを作ります。 | Child's face lighting up (Bright/Warm colors). |
 | **5 (Promise)** | 半年後、笑顔で通知表を見せに来る。<br>そんな未来を、<br>私たちと一緒に作りませんか？ | Smiling parent and child. |
-| **6 (CTA)** | **自信があるから、保証します。**<br>成績が上がらなければ全額返金。<br>まずは無料相談へ。<br><br>📍ECCベストワン藍住 | Warm, inviting design. |
+| **6 (CTA)** | **自信があるから、保証します。**<br>成績が上がらなければ2ヶ月間授業料無料。<br>まずは無料相談へ。<br><br>📍ECCベストワン藍住 | Warm, inviting design. |
 
 **Caption:**
 「勉強しなさい！」という毎日、もう終わりにしませんか？
@@ -54,7 +54,7 @@ ECCベストワン藍住では、「成績アップ保証制度」を導入し�
 お子様がつまずいているのは、実はほんの些細なことかもしれません。
 私たちは、その「つまずき」を見つけ出し、「できる！」という自信に変えます。
 
-もし結果が出なければ、授業料はいただきません。
+もし結果が出なければ、2ヶ月間の授業料が無料になります。
 それが、私たちの覚悟です。
 
 お子様の可能性を、私たちに預けてみませんか？
@@ -87,7 +87,7 @@ ECCベストワン藍住では、「成績アップ保証制度」を導入し�
 「自分に合ったやり方」に出会っていないだけです。
 
 自信を取り戻す半年間、始めませんか？
-万が一、結果が出なければ全額返金いたします。
+万が一、結果が出なければその先2ヶ月間の授業料が無料となります。
 
 詳しくはプロフィールのURLから。
 🔗 @ecc_bestone_aizumi
@@ -119,7 +119,7 @@ ECCベストワン藍住なら、AIを活用した「最短ルート」の学習
 部活引退後では遅すぎる。
 「今」から効率よく始めよう。
 
-結果が出なければ全額返金。リスクゼロで挑戦できます。
+結果が出なければその先2ヶ月間の授業料が無料。リスクを抑えて挑戦できます。
 詳細はこちらから👇
 🔗 @ecc_bestone_aizumi
 
@@ -137,7 +137,7 @@ ECCベストワン藍住なら、AIを活用した「最短ルート」の学習
 | **2 (Problem)** | 今の成績でいける高校を選ぶ。<br>それは「逃げ」の選択かもしれません。 | Crossroads sign. |
 | **3 (Hope)** | 行きたい高校があるなら、<br>そこを目指すべきです。<br>半年あれば、景色は変わります。 | View of a school building or a bright horizon. |
 | **4 (Method)** | 基礎学力テスト対策、<br>苦手単元の総復習、<br>戦略は私たちにお任せください。 | Strategic map/Compass visual. |
-| **5 (Commitment)** | **私たちの覚悟を見てください。**<br>目標未達なら、授業料は返金します。<br>それだけ、本気です。 | Strong, bold font. Trustworthy blue color. |
+| **5 (Commitment)** | **私たちの覚悟を見てください。**<br>目標未達なら、2ヶ月間の授業料が無料。<br>それだけ、本気です。 | Strong, bold font. Trustworthy blue color. |
 | **6 (CTA)** | **新学年に向けてスタートダッシュ。**<br>無料面談のご予約は<br>プロフィールリンクから。<br><br>📍ECCベストワン藍住 | Professional business card style. |
 
 **Caption:**
